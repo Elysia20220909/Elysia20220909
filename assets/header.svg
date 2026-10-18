@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="440" viewBox="0 0 1440 440" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">ELYSIA</title>
+  <desc id="description">Curiosity, made useful. Soft pink and lavender light, fine orbital lines, and a few stars against a deep indigo sky.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="80" y1="20" x2="1350" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171429" />
+      <stop offset="0.52" stop-color="#211A39" />
+      <stop offset="1" stop-color="#17182F" />
+    </linearGradient>
+    <radialGradient id="rose" cx="0" cy="0" r="1" gradientTransform="translate(230 390) rotate(-22) scale(650 410)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3BED6" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#F3BED6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lilac" cx="0" cy="0" r="1" gradientTransform="translate(1180 80) rotate(150) scale(610 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9BBEF" stop-opacity="0.26" />
+      <stop offset="1" stop-color="#C9BBEF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="letters" x1="458" y1="138" x2="980" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1F7" />
+      <stop offset="0.48" stop-color="#F3BED6" />
+      <stop offset="1" stop-color="#D4C8F4" />
+    </linearGradient>
+    <linearGradient id="orbit" x1="10" y1="380" x2="1390" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3BED6" stop-opacity="0" />
+      <stop offset="0.35" stop-color="#F3BED6" stop-opacity="0.25" />
+      <stop offset="0.7" stop-color="#C9BBEF" stop-opacity="0.36" />
+      <stop offset="1" stop-color="#C9BBEF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1440" height="440" rx="24" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="440" fill="url(#sky)" />
+    <rect width="1440" height="440" fill="url(#rose)" />
+    <rect width="1440" height="440" fill="url(#lilac)" />
+
+    <g stroke="url(#orbit)" stroke-width="1.2">
+      <ellipse cx="736" cy="238" rx="788" ry="184" transform="rotate(-13 736 238)" />
+      <ellipse cx="750" cy="238" rx="816" ry="239" transform="rotate(-13 750 238)" />
+    </g>
+
+    <g fill="#E6DDF8">
+      <circle cx="183" cy="98" r="2" opacity="0.55" />
+      <circle cx="353" cy="60" r="1.5" opacity="0.35" />
+      <circle cx="1243" cy="129" r="2.5" opacity="0.7" />
+      <circle cx="1301" cy="329" r="1.5" opacity="0.45" />
+      <circle cx="1096" cy="361" r="2" opacity="0.4" />
+      <circle cx="255" cy="343" r="2" opacity="0.45" />
+    </g>
+    <g stroke="#F3BED6" stroke-width="1.5" stroke-linecap="round">
+      <path d="M301 177V191M294 184H308" opacity="0.7" />
+      <path d="M1148 252V270M1139 261H1157" opacity="0.75" />
+      <path d="M1048 84V94M1043 89H1053" opacity="0.5" />
+    </g>
+
+    <path d="M693 110H711M729 110H747" stroke="#D9C8EB" stroke-opacity="0.6" />
+    <path d="M720 102L726 110L720 118L714 110Z" fill="#F3BED6" fill-opacity="0.9" />
+
+    <text x="732" y="253" text-anchor="middle" fill="url(#letters)" font-family="Georgia, 'Times New Roman', serif" font-size="130" font-weight="400" letter-spacing="24">ELYSIA</text>
+    <text x="720" y="315" text-anchor="middle" fill="#E2D9ED" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="400" letter-spacing="3">Curiosity, made useful.</text>
+
+    <path d="M649 355H791" stroke="#DDC8E7" stroke-opacity="0.35" />
+  </g>
+</svg>
