@@ -3,23 +3,26 @@
 </p>
 
 <p align="center">
-  <strong>Chloe / @Elysia20220909</strong>
+  <strong>Chloe / Elysia</strong>
 </p>
 
 <p align="center">
-  <em>Curiosity, made useful.</em>
+  Rustで、AI-Native OSの基盤を開発しています。<br />
+  ローカルAIや、日本語を読みやすくする道具にも関心があります。
 </p>
 
 <p align="center">
-  気になる技術を試して、日々の道具を少しずつ。<br />
-  ローカルAIや、日本語を読みやすくする工夫に関心があります。
+  <strong>Rust</strong> &nbsp; / &nbsp; <strong>OS Development</strong> &nbsp; / &nbsp; <strong>Local AI</strong>
 </p>
 
-<p align="center">
-  <strong>Local AI</strong> &nbsp; / &nbsp; <strong>Japanese Writing</strong> &nbsp; / &nbsp; <strong>Open Source</strong>
-</p>
+## Featured project
 
-<br />
+### [ElysiaAI — RustでつくるAI-Native OS](https://github.com/Elysia20220909/ElysiaAI)
+
+AIの提案と、OSが許可する操作を分ける独自OSを開発しています。<br />
+現在はUEFI起動とカーネルの基盤を整える初期段階です。
+
+[プロジェクトを見る →](https://github.com/Elysia20220909/ElysiaAI)
 
 ## Exploring open source
 
