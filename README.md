@@ -31,7 +31,7 @@
 
 公開している作品には、Windows向けのファイル検査ツール [PC-Black-Box](https://github.com/Elysia20220909/PC-Black-Box) と、暗号の仮説を試せる [Kryptos K4 Lab](https://github.com/Elysia20220909/kryptos-k4-lab) があります。
 
-## Featured project
+## Featured projects
 
 ### [ElysiaAI — RustでつくるAI-Native OS](https://github.com/Elysia20220909/ElysiaAI)
 
@@ -39,6 +39,10 @@ AIの提案と、OSが許可する操作を分ける独自OSを開発してい�
 現在はUEFI起動とカーネルの基盤を整える初期段階です。
 
 [プロジェクトを見る →](https://github.com/Elysia20220909/ElysiaAI)
+
+### AegisLoop — ARTEXをもとにした日本語の防御検証ツール（非公開）
+
+[ARTEX](https://github.com/Autumn-27/ARTEX) の韓国語版を土台に、Go・Next.js・PostgreSQLを使って日本語のWebアプリを開発しています。ログからインシデントを調査し、検知ルールの変更前後で、見逃しや誤検知がどう変わるかを確かめています。
 
 ## Exploring open source
 
