@@ -1,4 +1,7 @@
-<p><img src="assets/header.svg" width="100%" alt="Elysia. Curiosity, made useful." /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" width="100%" alt="Elysia. Curiosity, made useful.">
+</picture>
 
 こんにちは、エリシア（Chloe）です。RustでOSを作っています。Windowsに届いたファイルを調べる道具や、好きなゲームの装備を見比べるアプリも開発しています。ローカルAIと、読みやすい日本語にも関心があります。
 
