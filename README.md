@@ -7,13 +7,26 @@
 </p>
 
 <p align="center">
-  Rustで、AI-Native OSの基盤を開発しています。<br />
+  こんにちは、エリシアです。Rustで、AIが操作を提案し、OSがその権限を確かめる仕組みを作っています。<br />
+  Windowsに届いたファイルの安全性を調べたり、好きなゲームの装備を見比べる道具を作ったりしています。<br />
   ローカルAIや、日本語を読みやすくする道具にも関心があります。
 </p>
 
 <p align="center">
   <strong>Rust</strong> &nbsp; / &nbsp; <strong>OS Development</strong> &nbsp; / &nbsp; <strong>Local AI</strong>
 </p>
+
+## 使ってきた言語とスキル
+
+| 言語 | プロジェクトで取り組んだこと |
+| --- | --- |
+| Rust | UEFIからカーネルを起動し、QEMU上でメモリ管理や操作の権限を検証しています。 |
+| C# / .NET | Windowsで、ダウンロードしたファイルを実行せずに署名・入手元・形式を調べるツールを開発しています。 |
+| Python | 暗号作品Kryptos K4の候補鍵を照合し、同じ条件で結果を確かめられるように自動テストを書いています。 |
+| TypeScript / JavaScript | Destiny 2の装備を見比べる画面をTypeScriptで、Bungie APIと連携するローカルサーバーをJavaScriptで作っています。 |
+| PowerShell | CodexとClaude Codeの共通設定を同期し、設定のずれや読み込みエラーをテストで検出しています。 |
+
+公開している作品には、Windows向けのファイル検査ツール [PC-Black-Box](https://github.com/Elysia20220909/PC-Black-Box) と、暗号の仮説を試せる [Kryptos K4 Lab](https://github.com/Elysia20220909/kryptos-k4-lab) があります。
 
 ## Featured project
 
