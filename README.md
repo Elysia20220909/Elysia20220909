@@ -42,7 +42,7 @@ AIの提案と、OSが許可する操作を分ける独自OSを開発してい�
 
 ### AegisLoop — ARTEXをもとにした日本語の防御検証ツール（非公開）
 
-[ARTEX](https://github.com/Autumn-27/ARTEX) の韓国語版を土台に、Go・Next.js・PostgreSQLを使って日本語のWebアプリを開発しています。ログからインシデントを調査し、検知ルールの変更前後で、見逃しや誤検知がどう変わるかを確かめています。
+ARTEXの韓国語版を土台に、Go・Next.js・PostgreSQLを使って日本語のWebアプリを開発しています。ログからインシデントを調査し、検知ルールの変更前後で、見逃しや誤検知がどう変わるかを確かめています。
 
 ## Exploring open source
 
