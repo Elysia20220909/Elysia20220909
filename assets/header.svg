@@ -1,67 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="440" viewBox="0 0 1440 440" fill="none" role="img" aria-labelledby="title description">
-  <title id="title">ELYSIA</title>
-  <desc id="description">Curiosity, made useful. Soft pink and lavender light, fine orbital lines, and a few stars against a deep indigo sky.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="332" viewBox="0 0 1000 332" role="img" aria-labelledby="title desc">
+  <title id="title">Elysia. Curiosity, made useful.</title>
+  <desc id="desc">Three translucent, silver-edged layers in ice blue and lilac float beside the Elysia wordmark.</desc>
+  <style>
+    .base { fill: #f6f7fa; }
+    .ink { fill: #202127; }
+    .muted { fill: #52545f; }
+    .period { fill: #727493; }
+    .atmosphere { opacity: .53; }
+    .floor { opacity: .22; }
+    .outline { stroke: #525b8c; stroke-opacity: .12; }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #111319; }
+      .ink { fill: #f5f5f7; }
+      .muted { fill: #c6c8d4; }
+      .period { fill: #b8b7de; }
+      .atmosphere { opacity: .18; }
+      .floor { opacity: .55; }
+      .outline { stroke: #ccdbff; stroke-opacity: .13; }
+    }
+  </style>
   <defs>
-    <linearGradient id="sky" x1="80" y1="20" x2="1350" y2="440" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#171429" />
-      <stop offset="0.52" stop-color="#211A39" />
-      <stop offset="1" stop-color="#17182F" />
-    </linearGradient>
-    <radialGradient id="rose" cx="0" cy="0" r="1" gradientTransform="translate(230 390) rotate(-22) scale(650 410)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F3BED6" stop-opacity="0.22" />
-      <stop offset="1" stop-color="#F3BED6" stop-opacity="0" />
+    <clipPath id="frame"><rect width="1000" height="332" rx="26"/></clipPath>
+    <rect id="sheet" width="259" height="214" rx="45"/>
+    <clipPath id="surface"><use xlink:href="#sheet"/></clipPath>
+    <radialGradient id="haze">
+      <stop stop-color="#b9bffa"/><stop offset=".58" stop-color="#c8c9f4" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#b0c8f5" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="lilac" cx="0" cy="0" r="1" gradientTransform="translate(1180 80) rotate(150) scale(610 420)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#C9BBEF" stop-opacity="0.26" />
-      <stop offset="1" stop-color="#C9BBEF" stop-opacity="0" />
+    <radialGradient id="shadow">
+      <stop stop-color="#272b50" stop-opacity=".68"/><stop offset=".52" stop-color="#4e4f86" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5f6390" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="letters" x1="458" y1="138" x2="980" y2="270" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFF1F7" />
-      <stop offset="0.48" stop-color="#F3BED6" />
-      <stop offset="1" stop-color="#D4C8F4" />
+    <linearGradient id="edge" x1="0" y1="0" x2=".9" y2=".9" gradientUnits="objectBoundingBox">
+      <stop stop-color="#9195bf"/><stop offset=".25" stop-color="#f8f5ff"/>
+      <stop offset=".43" stop-color="#b8c9e7"/><stop offset=".64" stop-color="#787f9e"/>
+      <stop offset=".81" stop-color="#ded8f4"/><stop offset="1" stop-color="#8084af"/>
     </linearGradient>
-    <linearGradient id="orbit" x1="10" y1="380" x2="1390" y2="70" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F3BED6" stop-opacity="0" />
-      <stop offset="0.35" stop-color="#F3BED6" stop-opacity="0.25" />
-      <stop offset="0.7" stop-color="#C9BBEF" stop-opacity="0.36" />
-      <stop offset="1" stop-color="#C9BBEF" stop-opacity="0" />
+    <linearGradient id="lower" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#cdd8ed"/><stop offset=".33" stop-color="#adb9df"/>
+      <stop offset=".68" stop-color="#8988b5"/><stop offset="1" stop-color="#d5c9e4"/>
     </linearGradient>
-    <clipPath id="frame">
-      <rect width="1440" height="440" rx="24" />
-    </clipPath>
+    <linearGradient id="middle" x1="0" y1=".75" x2=".95" y2=".2">
+      <stop stop-color="#dff4fc"/><stop offset=".28" stop-color="#b2c6e2"/>
+      <stop offset=".68" stop-color="#c5bbdc"/><stop offset="1" stop-color="#f8e5ee"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#eaf7ff"/><stop offset=".2" stop-color="#c3ddf0"/><stop offset=".46" stop-color="#d4d5ed"/>
+      <stop offset=".7" stop-color="#e3d8ee"/><stop offset="1" stop-color="#fff0df"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" x2=".9" y1="0" y2=".82">
+      <stop stop-color="white" stop-opacity=".05"/><stop offset=".46" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset=".71" stop-color="#f5e9fc" stop-opacity=".23"/><stop offset="1" stop-color="white" stop-opacity=".06"/>
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1440" height="440" fill="url(#sky)" />
-    <rect width="1440" height="440" fill="url(#rose)" />
-    <rect width="1440" height="440" fill="url(#lilac)" />
+    <rect class="base" width="1000" height="332"/>
+    <ellipse class="atmosphere" cx="784" cy="186" rx="326" ry="102" fill="url(#haze)"/>
+    <ellipse class="floor" cx="771" cy="284" rx="190" ry="25" fill="url(#shadow)"/>
 
-    <g stroke="url(#orbit)" stroke-width="1.2">
-      <ellipse cx="736" cy="238" rx="788" ry="184" transform="rotate(-13 736 238)" />
-      <ellipse cx="750" cy="238" rx="816" ry="239" transform="rotate(-13 750 238)" />
+    <!-- One projected plane, drawn again at each height to keep the edges aligned. -->
+    <g transform="matrix(.86 .355 -.64 .47 719 113)">
+      <use xlink:href="#sheet" transform="translate(4 5)" fill="url(#edge)"/>
+      <use xlink:href="#sheet" fill="url(#lower)" stroke="#ecf5ff" stroke-width="1.7"/>
+    </g>
+    <g transform="matrix(.86 .355 -.64 .47 730 75)">
+      <use xlink:href="#sheet" transform="translate(4 5)" fill="url(#edge)"/>
+      <use xlink:href="#sheet" fill="url(#middle)" stroke="#fbf7ff" stroke-width="1.7"/>
+    </g>
+    <g transform="matrix(.86 .355 -.64 .47 741 36)">
+      <use xlink:href="#sheet" transform="translate(5 6)" fill="url(#edge)"/>
+      <use xlink:href="#sheet" fill="url(#top)"/>
+      <g clip-path="url(#surface)">
+        <path d="M-48 135C32 159 71 32 153 27S260 70 316 12L335 55C240 127 191 35 126 72S40 210-45 180Z" fill="url(#ribbon)"/>
+        <path d="M-38 183C52 211 85 113 143 87S236 114 301 67" fill="none" stroke="white" stroke-width="1.4" opacity=".52"/>
+      </g>
+      <use xlink:href="#sheet" fill="none" stroke="#fff" stroke-width="2.2" stroke-opacity=".88"/>
     </g>
 
-    <g fill="#E6DDF8">
-      <circle cx="183" cy="98" r="2" opacity="0.55" />
-      <circle cx="353" cy="60" r="1.5" opacity="0.35" />
-      <circle cx="1243" cy="129" r="2.5" opacity="0.7" />
-      <circle cx="1301" cy="329" r="1.5" opacity="0.45" />
-      <circle cx="1096" cy="361" r="2" opacity="0.4" />
-      <circle cx="255" cy="343" r="2" opacity="0.45" />
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <text class="ink" x="57" y="189" font-size="121" font-weight="700" letter-spacing="-5">Elysia<tspan class="period" dx="3">.</tspan></text>
+      <text class="muted" x="62" y="245" font-size="36" letter-spacing="-1.1">Curiosity, made useful.</text>
     </g>
-    <g stroke="#F3BED6" stroke-width="1.5" stroke-linecap="round">
-      <path d="M301 177V191M294 184H308" opacity="0.7" />
-      <path d="M1148 252V270M1139 261H1157" opacity="0.75" />
-      <path d="M1048 84V94M1043 89H1053" opacity="0.5" />
-    </g>
-
-    <path d="M693 110H711M729 110H747" stroke="#D9C8EB" stroke-opacity="0.6" />
-    <path d="M720 102L726 110L720 118L714 110Z" fill="#F3BED6" fill-opacity="0.9" />
-
-    <text x="732" y="253" text-anchor="middle" fill="url(#letters)" font-family="Georgia, 'Times New Roman', serif" font-size="130" font-weight="400" letter-spacing="24">ELYSIA</text>
-    <text x="720" y="315" text-anchor="middle" fill="#E2D9ED" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="400" letter-spacing="3">Curiosity, made useful.</text>
-
-    <path d="M649 355H791" stroke="#DDC8E7" stroke-opacity="0.35" />
   </g>
+  <rect class="outline" x=".5" y=".5" width="999" height="331" rx="25.5" fill="none"/>
 </svg>

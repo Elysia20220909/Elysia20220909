@@ -1,55 +1,42 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="ELYSIA — Curiosity, made useful. A deep indigo sky with soft pink and lavender light." />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" width="100%" alt="Elysia. Curiosity, made useful.">
+</picture>
 
-<p align="center">
-  <strong>Chloe / Elysia</strong>
-</p>
-
-<p align="center">
-  こんにちは、エリシアです。Rustで、AIが操作を提案し、OSがその権限を確かめる仕組みを作っています。<br />
-  Windowsに届いたファイルの安全性を調べたり、好きなゲームの装備を見比べる道具を作ったりしています。<br />
-  ローカルAIや、日本語を読みやすくする道具にも関心があります。
-</p>
-
-<p align="center">
-  <strong>Rust</strong> &nbsp; / &nbsp; <strong>OS Development</strong> &nbsp; / &nbsp; <strong>Local AI</strong>
-</p>
-
-## 使ってきた言語とスキル
-
-| 言語・技術 | プロジェクトで取り組んだこと |
-| --- | --- |
-| Rust | UEFIからカーネルを起動し、QEMU上でメモリ管理や操作の権限を検証しています。 |
-| C# / .NET | Windowsで、ダウンロードしたファイルを実行せずに署名・入手元・形式を調べるツールを開発しています。 |
-| Python | ComfyUIの画像生成ワークフローをコードで組み立てています。暗号の実験では、Kryptos K4の候補鍵を照合する処理に自動テストを書いています。 |
-| TypeScript / JavaScript / SCSS | Destiny 2の装備を見比べる画面をTypeScriptとSCSSで作り、JavaScriptのサーバーからBungie APIと連携しています。画面の操作はPlaywrightでテストしています。 |
-| Swift / SwiftUI | iPhoneで武器を名前やパーク（特殊効果）から探し、評価順に並べられる画面を作っています。 |
-| Lua | Cyberpunk 2077のMODを作り、ゲームに追加するアイテムを事前に一覧で確認できるようにしています。 |
-| PowerShell | CodexとClaude Codeの共通設定の同期を自動化しています。同期が途中で止まった場合の復旧も、GitHub Actions上でPesterを使ってテストしています。 |
-| シェルスクリプト（sh） | WSLの検証環境を整え、一般ユーザーの権限や外部通信の制限が想定どおりに働くかを確かめています。 |
-
-公開している作品には、Windows向けのファイル検査ツール [PC-Black-Box](https://github.com/Elysia20220909/PC-Black-Box) と、暗号の仮説を試せる [Kryptos K4 Lab](https://github.com/Elysia20220909/kryptos-k4-lab) があります。
+こんにちは、エリシア（Chloe）です。RustでOSを作っています。Windowsに届いたファイルを調べる道具や、好きなゲームの装備を見比べるアプリも開発しています。ローカルAIと、読みやすい日本語にも関心があります。
 
 ## Featured projects
 
-### [ElysiaAI — RustでつくるAI-Native OS](https://github.com/Elysia20220909/ElysiaAI)
+### ElysiaAI
 
-AIの提案と、OSが許可する操作を分ける独自OSを開発しています。<br />
-現在はUEFI起動とカーネルの基盤を整える初期段階です。
+AIが「この操作をしたい」と提案したとき、OSは何を根拠に許可するのか。その仕組みをRustで作っています。今はUEFIからカーネルを起動し、メモリ管理や操作の権限をQEMUで確かめています。  
+<sub>Rust · UEFI · QEMU　／　非公開</sub>
 
-[プロジェクトを見る →](https://github.com/Elysia20220909/ElysiaAI)
+### AegisLoop
 
-### AegisLoop — ARTEXをもとにした日本語の防御検証ツール（非公開）
+ARTEXの韓国語版を土台にした、日本語の防御検証ツールです。ログからインシデントを調べ、検知ルールを変えたあとで、見逃しや誤検知がどう変わったかを比較できます。  
+<sub>Go · Next.js · PostgreSQL　／　非公開</sub>
 
-ARTEXの韓国語版を土台に、Go・Next.js・PostgreSQLを使って日本語のWebアプリを開発しています。ログからインシデントを調査し、検知ルールの変更前後で、見逃しや誤検知がどう変わるかを確かめています。
+### 公開しているツール
+
+- **[PC-Black-Box](https://github.com/Elysia20220909/PC-Black-Box)**　Windowsに届いたファイルを実行せず、署名・入手元・形式を調べるC# / .NET製のツールです。
+- **[Kryptos K4 Lab](https://github.com/Elysia20220909/kryptos-k4-lab)**　暗号作品Kryptos K4の候補鍵をPythonで照合し、同じ条件で仮説を試し直せる実験ツールです。
+
+## 使ってきた言語とスキル
+
+**WebとiPhone**  
+Destiny 2の装備比較画面はTypeScriptとSCSSで作り、JavaScriptでBungie APIと連携させています。画面操作のテストにはPlaywrightを使用。iPhone版ではSwiftとSwiftUIを使い、武器を名前やパーク（特殊効果）で探して、評価順に並べられるようにしました。
+
+**ゲームと画像生成**  
+LuaでCyberpunk 2077のMODを作り、追加するアイテムをゲーム内で事前に確認できるようにしました。PythonではComfyUIの画像生成ワークフローを組み立てています。
+
+**開発環境とテスト**  
+PowerShellでCodexとClaude Codeの共通設定を同期し、途中で止まった場合の復旧をPesterとGitHub Actionsでテストしています。WSLではシェルスクリプト（sh）を使い、一般ユーザーの権限や外部通信の制限を確かめています。
 
 ## Exploring open source
 
-気になっているオープンソースを、手元で探るためのforkです。
+気になるプロジェクトをフォークして、手元で試しています。リンク先はそれぞれの開発元です。
 
-| Project | 気になっていること |
-| :--- | :--- |
-| [Strata](https://github.com/Elysia20220909/Strata) | 身近なハードウェアで動かすローカルAI<br /><sub>Forked from [Niko1221/Strata](https://github.com/Niko1221/Strata)</sub> |
-| [ps5lm](https://github.com/Elysia20220909/ps5lm) | PS5でのLLM実行を探るプロジェクト<br /><sub>Forked from [abhi245y/PS5LM-Plus](https://github.com/abhi245y/PS5LM-Plus)</sub> |
-| [yomiyasu](https://github.com/Elysia20220909/yomiyasu) | AIが生成した日本語を、自然で読みやすく<br /><sub>Forked from [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu)</sub> |
+- [Strata](https://github.com/Niko1221/Strata) — 身近なハードウェアでローカルAIを動かす。
+- [PS5LM-Plus](https://github.com/abhi245y/PS5LM-Plus) — PS5で言語モデルを動かす。
+- [yomiyasu](https://github.com/nanaism/yomiyasu) — AIが生成した日本語を、自然で読みやすい文章に整える。
