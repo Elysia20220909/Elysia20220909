@@ -18,13 +18,16 @@
 
 ## 使ってきた言語とスキル
 
-| 言語 | プロジェクトで取り組んだこと |
+| 言語・技術 | プロジェクトで取り組んだこと |
 | --- | --- |
 | Rust | UEFIからカーネルを起動し、QEMU上でメモリ管理や操作の権限を検証しています。 |
 | C# / .NET | Windowsで、ダウンロードしたファイルを実行せずに署名・入手元・形式を調べるツールを開発しています。 |
-| Python | 暗号作品Kryptos K4の候補鍵を照合し、同じ条件で結果を確かめられるように自動テストを書いています。 |
-| TypeScript / JavaScript | Destiny 2の装備を見比べる画面をTypeScriptで、Bungie APIと連携するローカルサーバーをJavaScriptで作っています。 |
-| PowerShell | CodexとClaude Codeの共通設定を同期し、設定のずれや読み込みエラーをテストで検出しています。 |
+| Python | ComfyUIの画像生成ワークフローをコードで組み立てています。暗号の実験では、Kryptos K4の候補鍵を照合する処理に自動テストを書いています。 |
+| TypeScript / JavaScript / SCSS | Destiny 2の装備を見比べる画面をTypeScriptとSCSSで作り、JavaScriptのサーバーからBungie APIと連携しています。画面の操作はPlaywrightでテストしています。 |
+| Swift / SwiftUI | iPhoneで武器を名前やパーク（特殊効果）から探し、評価順に並べられる画面を作っています。 |
+| Lua | Cyberpunk 2077のMODを作り、ゲームに追加するアイテムを事前に一覧で確認できるようにしています。 |
+| PowerShell | CodexとClaude Codeの共通設定の同期を自動化しています。同期が途中で止まった場合の復旧も、GitHub Actions上でPesterを使ってテストしています。 |
+| シェルスクリプト（sh） | WSLの検証環境を整え、一般ユーザーの権限や外部通信の制限が想定どおりに働くかを確かめています。 |
 
 公開している作品には、Windows向けのファイル検査ツール [PC-Black-Box](https://github.com/Elysia20220909/PC-Black-Box) と、暗号の仮説を試せる [Kryptos K4 Lab](https://github.com/Elysia20220909/kryptos-k4-lab) があります。
 
