@@ -18,7 +18,7 @@ AIが提案した操作を、OSは何を根拠に許可するのか。その仕�
 
 `Rust` `UEFI` `QEMU` · 非公開
 
-### [Liminwall](https://github.com/Elysia20220909/liminwall)（旧Kurogaki・黒柿）
+### [Liminwall](https://github.com/Elysia20220909/liminwall)
 
 防御に重点を置いた日本語のセキュリティ運用ツールです。ログからインシデントを調べ、検知ルールの変更前後で見逃しや誤検知を比べられます（AegisLoop）。5段階の封じ込め機能（ICE）も備えています。
 
